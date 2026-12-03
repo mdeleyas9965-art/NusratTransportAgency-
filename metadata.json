@@ -1,0 +1,6 @@
+{
+  "name": "Nusrat Transport Agency",
+  "description": "Premier carrying contractor, heavy crane lifting, and river-based sand extraction logistics across Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
